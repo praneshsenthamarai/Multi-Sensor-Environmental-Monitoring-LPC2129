@@ -170,5 +170,5 @@ should be calibrated for the actual sensors and circuit.
 ## Author
 
 **Your Name**
-
+**Pranesh P**
 Update this section with your name and project details.
